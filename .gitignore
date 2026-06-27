@@ -1,0 +1,9 @@
+/.vscode
+/kanban-vscode-extension-0.0.1.vsix
+/kanban.js
+/node_modules
+/out
+/package-lock.json
+/package.json
+/src
+/tsconfig.json
